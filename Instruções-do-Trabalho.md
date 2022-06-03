@@ -1,4 +1,4 @@
-Descrição
+Descrição:
 
 A turma será responsável por modelar uma plataforma simulada de negociação de ações.
 Esta plataforma será chamada de StockFEI e é responsável pela iteração com os clientes
