@@ -1,6 +1,6 @@
 Diagrama de Classes
 
-![m2](https://user-images.githubusercontent.com/80078846/171967518-eb1db207-63e0-4a94-8f33-d073fbc5e5ab.png)
+![m2](https://user-images.githubusercontent.com/80078846/171967599-d6a2c64f-9634-46ff-84d2-7aa209358120.png)
 
 ### Classe Cliente
 
